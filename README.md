@@ -3,7 +3,6 @@
 [![Preprint](https://img.shields.io/badge/Preprint-2026-b31b1b.svg)](#)
 [![Framework](https://img.shields.io/badge/PyTorch-Framework-ee4c2c.svg)](#)
 
-**Authors:** [Vedant Dalimkar](mailto:vedant.dalimkar@airamatrix.com), [Nilanjan Chattopadhyay](mailto:nilanjan.chattopadhyay@airamatrix.com)
 ---
 
 ## Overview
