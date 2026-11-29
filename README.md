@@ -16,16 +16,6 @@ HistoMatch resolves these bottlenecks through two core modules:
 
 ---
 
-## Architecture
-
-<p align="center">
-  <img src="assets/architecture.png" alt="HistoMatch Framework" width="850"/>
-</p>
-
-*Note: Place Figure 2 from the preprint into `assets/architecture.png`.*
-
----
-
 ## Quantitative Results
 
 HistoMatch is evaluated using a **UNet with a ConvNeXt-Base backbone** across three benchmark histopathology datasets using mean Intersection-over-Union (**mIoU %**).
